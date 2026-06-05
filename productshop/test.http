@@ -1,1 +1,4 @@
 GET http://localhost:4004/odata/v4/product/printHelloworld(input='Aarish')
+
+
+GET http://localhost:4004/rest/product/printHelloworld(input='Aarish')
